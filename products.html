@@ -6,13 +6,53 @@
     <title>Продукти | Анна Запорожська — ТВІЙ ПСИХОЛОГ</title>
     <meta
       name="description"
-      content="Книга та психологічні аудіопрактики Анни Запорожської. Опис, ціни та придбання."
+      content="Книги, щоденники та психологічні аудіопрактики Анни Запорожської. Опис, ціни та придбання."
     />
     <link rel="icon" href="img/favicon.ico" sizes="any" />
     <link rel="stylesheet" href="style.css" />
     <style>
       .products {
         padding-top: 30px;
+      }
+      .products .products__grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+      .products .product-card {
+        min-width: 0;
+        grid-template-rows: auto 1fr;
+        align-content: start;
+      }
+      .products .product-card__content {
+        align-content: start;
+      }
+      .products .product-card__actions .btn {
+        max-width: 100%;
+        min-width: 0;
+        text-align: center;
+        white-space: normal;
+      }
+      .products .product-card .photo-frame--product {
+        width: 100%;
+        height: 450px;
+        aspect-ratio: 3 / 4;
+      }
+      .products .product-card .photo-frame--product img {
+        position: absolute;
+        inset: 0;
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+      }
+      @media (max-width: 768px) {
+        .products .products__grid {
+          grid-template-columns: minmax(0, 1fr);
+        }
+      }
+
+      .new-product__notice {
+        margin: 0;
+        color: var(--muted);
+        font-size: 13px;
       }
     </style>
   </head>
@@ -64,7 +104,7 @@
             <div class="products__head fade-up">
               <p class="section-label">Продукти</p>
               <h2 class="section-title">
-                Практики та медитації для внутрішньої опори
+                Книги, щоденники та медитації для внутрішньої опори
               </h2>
               <p class="products__intro">
                 М’які психологічні інструменти, до яких можна повертатися у
@@ -74,7 +114,7 @@
             </div>
 
             <div class="products__grid">
-              <article class="product-card product-card--featured fade-up">
+              <article class="product-card fade-up">
                 <div class="product-card__media">
                   <div class="photo-frame photo-frame--product">
                     <img
@@ -147,6 +187,206 @@
 Рекомендовано використання при підготовці практичних психологів у рамках практичних занять таких предметів, як: психологія особистості, вікова психологія, кризова психологія, практикум із загальної психології, основи психологічної практики, психологічне консультування, психологічна корекція та ін.
 
 В книзі 152 сторінки."
+                    >
+                      Детальніше
+                    </button>
+                  </div>
+                </div>
+              </article>
+              <article class="product-card new-product fade-up">
+                <div class="product-card__media">
+                  <div
+                    class="photo-frame photo-frame--product new-product__photo"
+                  >
+                    <img
+                      src="img/freedom-1.webp"
+                      alt="«Свобода бути собою. Книга практик для життя без компромісів»"
+                      loading="lazy"
+                    />
+                  </div>
+                </div>
+                <div class="product-card__content">
+                  <p class="section-label">Мої книги</p>
+                  <h3 class="product-card__title">
+                    «Свобода бути собою. Книга практик для життя без
+                    компромісів»
+                  </h3>
+                  <div class="product-card__excerpt">
+                    <p>
+                      Книга, створена у співавторстві 17 психологів. У ній
+                      зібрані психологічні техніки та практики для роботи із
+                      самооцінкою, особистими межами, страхом осуду, внутрішнім
+                      критиком, залежністю від чужої думки та фінансовими
+                      переконаннями.
+                    </p>
+                  </div>
+                  <div class="product-card__meta">
+                    <span>188 сторінок</span>
+                  </div>
+                  <div class="product-card__actions">
+                    <!-- PAYMENT_FREEDOM_HARD: вставити URL у href та видалити aria-disabled -->
+                    <a
+                      class="btn payment-pending"
+                      id="payment-freedom-hard"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      href="https://secure.wayforpay.com/button/b636fb1f4b897"
+                      >Тверда обкладинка — 500 грн</a
+                    >
+                    <!-- PAYMENT_FREEDOM_SOFT: вставити URL у href та видалити aria-disabled -->
+                    <a
+                      class="btn payment-pending"
+                      id="payment-freedom-soft"
+                      target="_blank"
+                      href="https://secure.wayforpay.com/button/be1ba4aa28da0"
+                      rel="noopener noreferrer"
+                      >М’яка обкладинка — 450 грн</a
+                    >
+                    <!-- PAYMENT_FREEDOM_DIGITAL: вставити URL у href та видалити aria-disabled -->
+                    <a
+                      class="btn payment-pending"
+                      id="payment-freedom-digital"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      href="https://secure.wayforpay.com/button/be1ba4aa28da0"
+                      >Електронна версія — 450 грн</a
+                    >
+                    <button
+                      class="btn btn__light product-modal-trigger"
+                      type="button"
+                      data-modal-title="«Свобода бути собою. Книга практик для життя без компромісів»"
+                      data-modal-label="Мої книги"
+                      data-modal-text="Книга, створена у співавторстві 17 психологів. У ній зібрані психологічні техніки та практики для роботи із самооцінкою, особистими межами, страхом осуду, внутрішнім критиком, залежністю від чужої думки та фінансовими переконаннями.
+
+У книзі представлені мої авторські напрацювання — п’ять психологічних технік, які допомагають краще зрозуміти себе, свої потреби та внутрішні обмеження.
+
+188 сторінок практичної роботи над собою та кращого розуміння власної ідентичності."
+                    >
+                      Детальніше
+                    </button>
+                  </div>
+                </div>
+              </article>
+              <article class="product-card new-product fade-up">
+                <div class="product-card__media">
+                  <div
+                    class="photo-frame photo-frame--product new-product__photo"
+                  >
+                    <img
+                      src="img/brain-1.webp"
+                      alt="«Все про мозок. Дидактичні казки для дітей»"
+                      loading="lazy"
+                    />
+                  </div>
+                </div>
+                <div class="product-card__content">
+                  <p class="section-label">Дитяча книга</p>
+                  <h3 class="product-card__title">
+                    «Все про мозок. Дидактичні казки для дітей»
+                  </h3>
+                  <div class="product-card__excerpt">
+                    <p>
+                      Унікальне ілюстроване видання, у якому зібрано 40
+                      авторських дидактичних казок від 40 психологів, які
+                      знайомлять дітей із мозком, його структурами та функціями.
+                    </p>
+                  </div>
+                  <div class="product-card__meta">
+                    <span>Від 7 років</span><span>40 казок</span>
+                  </div>
+                  <div class="product-card__actions">
+                    <!-- PAYMENT_BRAIN_PRINT: вставити URL у href та видалити aria-disabled -->
+                    <a
+                      class="btn payment-pending"
+                      id="payment-brain-print"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      href="https://secure.wayforpay.com/button/bb2838c729bd3"
+                      >Друкована книга — 1750 грн</a
+                    >
+                    <!-- PAYMENT_BRAIN_DIGITAL: вставити URL у href та видалити aria-disabled -->
+                    <a
+                      class="btn payment-pending"
+                      id="payment-brain-digital"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      href="https://secure.wayforpay.com/button/b622f1f4a5aac"
+                      >Електронна версія — 750 грн</a
+                    >
+                    <button
+                      class="btn btn__light product-modal-trigger"
+                      type="button"
+                      data-modal-title="«Все про мозок. Дидактичні казки для дітей»"
+                      data-modal-label="Дитяча книга"
+                      data-modal-text="Унікальне ілюстроване видання, у якому зібрано 40 авторських дидактичних казок від 40 психологів, які знайомлять дітей із мозком, його структурами та функціями.
+
+Книга поєднує казкотерапію, психоедукацію та науково-популярні знання. Кольорові ілюстрації, пізнавальні словнички й інфографіки допомагають краще зрозуміти та запам’ятати нову інформацію.
+
+Для дітей від 7 років, батьків, педагогів і всіх, хто хоче розвивати дитячу допитливість та інтерес до науки."
+                    >
+                      Детальніше
+                    </button>
+                  </div>
+                </div>
+              </article>
+              <article class="product-card new-product fade-up">
+                <div class="product-card__media">
+                  <div
+                    class="photo-frame photo-frame--product new-product__photo"
+                  >
+                    <img
+                      src="img/diary-1.webp"
+                      alt="Особливий щоденник для особливої тебе"
+                      loading="lazy"
+                    />
+                  </div>
+                </div>
+                <div class="product-card__content">
+                  <p class="section-label">Психологічний щоденник</p>
+                  <h3 class="product-card__title">
+                    Особливий щоденник для особливої тебе
+                  </h3>
+                  <div class="product-card__excerpt">
+                    <p>
+                      Хочеш змінити своє життя, але не знаєш, з чого почати? Цей
+                      щоденник допоможе тобі розібратися із собою, побачити
+                      власні обмеження, краще зрозуміти свої потреби та зробити
+                      перші кроки до змін.
+                    </p>
+                  </div>
+                  <div class="product-card__meta">
+                    <span>30 днів роботи над собою</span><span>Формат А5</span
+                    ><span>82 сторінки</span>
+                  </div>
+                  <div class="product-card__actions">
+                    <!-- PAYMENT_DIARY_PRINT: вставити URL у href та видалити aria-disabled -->
+                    <a
+                      class="btn payment-pending"
+                      id="payment-diary-print"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      href="https://secure.wayforpay.com/button/b9b58603e47df"
+                      >Друкований — 690 грн</a
+                    >
+                    <!-- PAYMENT_DIARY_DIGITAL: вставити URL у href та видалити aria-disabled -->
+                    <a
+                      class="btn payment-pending"
+                      id="payment-diary-digital"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      href="https://secure.wayforpay.com/button/b48152dd37a20"
+                      >Електронна версія — 390 грн</a
+                    >
+                    <button
+                      class="btn btn__light product-modal-trigger"
+                      type="button"
+                      data-modal-title="Особливий щоденник для особливої тебе"
+                      data-modal-label="Психологічний щоденник"
+                      data-modal-text="Хочеш змінити своє життя, але не знаєш, з чого почати? Цей щоденник допоможе тобі розібратися із собою, побачити власні обмеження, краще зрозуміти свої потреби та зробити перші кроки до змін.
+
+Усередині — 30 днів глибокої психологічної роботи: авторські вправи, додаткові запитання для саморефлексії, практики та мандали для психоемоційного розвантаження.
+
+Кожен день — новий крок до кращого розуміння себе, внутрішньої опори та життя, якого ти прагнеш."
                     >
                       Детальніше
                     </button>
@@ -274,7 +514,8 @@
         <div class="container products-page__bottom">
           <a href="index.html" class="btn btn__light"
             ><span class="long-arrow long-arrow--left" aria-hidden="true"></span
-            >Повернутися на головну</a>
+            >Повернутися на головну</a
+          >
         </div>
       </main>
       <footer class="site-footer">
