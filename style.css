@@ -1682,6 +1682,7 @@ button {
   .product-card__actions .btn {
     width: 100%;
     text-align: center;
+    font-size: 11px;
   }
 }
 
@@ -2884,8 +2885,12 @@ body.video-open {
   .products-preview__copy {
     display: contents;
   }
-  .products-preview__copy .section-label { order: 1; }
-  .products-preview__copy .section-title { order: 2; }
+  .products-preview__copy .section-label {
+    order: 1;
+  }
+  .products-preview__copy .section-title {
+    order: 2;
+  }
   .products-preview__media {
     order: 3;
     width: 100%;
@@ -2916,18 +2921,56 @@ body.video-open {
   line-height: 1.18;
   color: var(--text);
 }
-.products-preview__book-description { margin: 0 0 18px; color: var(--muted); }
-.products-preview__details { margin-bottom: 18px; }
-.products-preview__purchase { display: flex; flex-wrap: wrap; gap: 10px; margin-bottom: 24px; }
-.products-preview__purchase .btn { min-width: 0; padding: 12px 18px; height: auto; font-size: 12px; line-height: 1.4; }
-.products-preview__details .btn { min-width: 0; }
-.products-preview__all { width: fit-content; }
+.products-preview__book-description {
+  margin: 0 0 18px;
+  color: var(--muted);
+}
+.products-preview__details {
+  margin-bottom: 18px;
+}
+.products-preview__purchase {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 24px;
+}
+.products-preview__purchase .btn {
+  min-width: 0;
+  padding: 12px 18px;
+  height: auto;
+  font-size: 12px;
+  line-height: 1.4;
+}
+.products-preview__details .btn {
+  min-width: 0;
+}
+.products-preview__all {
+  width: fit-content;
+}
 @media (max-width: 768px) {
-  .products-preview__copy .products__intro { order: 4; margin-bottom: 12px; }
-  .products-preview__copy .products-preview__book-title { order: 5; }
-  .products-preview__copy .products-preview__book-description { order: 6; }
-  .products-preview__copy .products-preview__details { order: 7; }
-  .products-preview__copy .products-preview__purchase { order: 8; flex-direction: column; }
-  .products-preview__copy .products-preview__purchase .btn { width: 100%; }
-  .products-preview__copy > .products-preview__all { order: 9; align-self: stretch; width: 100%; }
+  .products-preview__copy .products__intro {
+    order: 4;
+    margin-bottom: 12px;
+  }
+  .products-preview__copy .products-preview__book-title {
+    order: 5;
+  }
+  .products-preview__copy .products-preview__book-description {
+    order: 6;
+  }
+  .products-preview__copy .products-preview__details {
+    order: 7;
+  }
+  .products-preview__copy .products-preview__purchase {
+    order: 8;
+    flex-direction: column;
+  }
+  .products-preview__copy .products-preview__purchase .btn {
+    width: 100%;
+  }
+  .products-preview__copy > .products-preview__all {
+    order: 9;
+    align-self: stretch;
+    width: 100%;
+  }
 }
